@@ -78,6 +78,7 @@ Proyectos abiertos que muestran **cómo trabajamos**. Úsalos, estúdialos o pí
 | 🔍 [**ens-linux-audit**](https://github.com/lnix-es/ens-linux-audit) | ¿Cómo de bastionado está tu servidor? 20 controles en segundos, con salida JSON para tu SIEM o pipeline |
 | 🏗️ [**terraform-proxmox-ens-vm**](https://github.com/lnix-es/terraform-proxmox-ens-vm) | VMs en Proxmox que nacen seguras: solo acceso por clave, VLAN y firewall desde el minuto cero |
 | 📊 [**itsm-incident-analytics**](https://github.com/lnix-es/itsm-incident-analytics) | Descubre qué está rompiendo tu SLA. Spoiler: casi nunca es la prioridad, son las reasignaciones |
+| 📈 [**sre-observability-stack**](https://github.com/lnix-es/sre-observability-stack) | Observabilidad en un comando con SLO, error budget y alertas por burn rate, con tests unitarios de las alertas |
 | 👥 [**ad-bulk-provisioning**](https://github.com/lnix-es/ad-bulk-provisioning) | Altas masivas en Active Directory con ensayo previo, nombres sin colisiones y registro auditable |
 
 > **Así encajan:** `terraform` crea la VM → `ansible` la bastiona → `audit` genera la evidencia.
