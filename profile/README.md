@@ -54,9 +54,19 @@ Aprendimos tres cosas que hoy aplicamos a cada cliente:
 | 🏗️ **Modernizar** | Dejar atrás servidores montados a mano que nadie se atreve a tocar | Migración y consolidación, virtualización (VMware, Proxmox, Hyper-V), nube e infraestructura como código |
 | ⚙️ **Automatizar** | Que las tareas repetitivas se hagan solas, siempre igual y sin errores | Ansible, Terraform, pipelines CI/CD, PowerShell y Python |
 | 🤖 **Integrar IA** | Que tu equipo encuentre respuestas en segundos y deje de apagar fuegos | Asistentes sobre tu documentación, análisis de incidencias y automatización inteligente |
+| 📈 **Fiabilidad (SRE)** | Enterarte de los problemas antes que tus usuarios y que cada incidente deje una lección | Observabilidad (Prometheus, Grafana, Loki, Zabbix), alertado, gestión de incidencias, postmortems, runbooks y despliegues offline para entornos aislados |
 | 🪟 **Windows a fondo** | Que tu entorno Microsoft deje de ser una caja negra | Active Directory, GPO, Exchange, SharePoint, MECM/SCCM, WSUS, Hyper-V y despliegue de puestos (MDT/WDS) |
 | 🛡️ **Asegurar** | Cumplir el ENS sin frenar el negocio | Bastionado, auditoría técnica y evidencias automáticas, integrados en todo lo anterior |
-| 🎓 **Formar** | Que tu equipo domine lo que montamos y no dependa de nadie | Cursos para administradores de sistemas (Linux, Windows, virtualización, automatización) y charlas de IA aplicada |
+| 🎓 **Formar** | Que tu equipo domine lo que montamos y no dependa de nadie | Cursos propios de PowerShell, Bash, Git, Ansible, Terraform, Hyper-V, Vagrant y Packer; itinerarios de administración de sistemas y charlas de IA aplicada |
+
+## 🏛️ Plataformas que hemos diseñado
+
+- **Laboratorios bajo demanda** (*Lab-as-Code*) para formación en redes y ciberseguridad: control plane propio, RBAC, auditoría inmutable, entornos con caducidad automática.
+- **Nube híbrida** on-prem + nube + nodo desplegado en campo, con red cifrada, identidad común y bus de datos, reproducible desde cero.
+- **Plataforma DevSecOps on-prem** con PKI propia, DNS, proxy inverso, secretos (Vault), inventario (NetBox), monitorización y automatización (AWX/Semaphore).
+- **Despliegues air-gapped**: plataformas completas que se instalan sin acceso a Internet, con imágenes y paquetes empaquetados y verificados.
+- **Monitor distribuido de enlaces de red** (SNMP/OSPF) con sensores en Go y estado compartido tolerante a fallos.
+- **ERP con IA local** (LLM on-prem) diseñado con arquitectura hexagonal y ADRs.
 
 ## 🚀 En qué estamos trabajando
 
@@ -102,6 +112,14 @@ Proyectos abiertos que muestran **cómo trabajamos**. Úsalos, estúdialos o pí
   <img alt="Exchange" src="https://img.shields.io/badge/Exchange-0078D4?logo=microsoftexchange&logoColor=white">
   <img alt="Zabbix" src="https://img.shields.io/badge/Zabbix-D40000?logo=zabbix&logoColor=white">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white">
+  <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white">
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white">
+  <img alt="Vault" src="https://img.shields.io/badge/Vault-FFEC6E?logo=vault&logoColor=black">
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white">
+  <img alt="Keycloak" src="https://img.shields.io/badge/Keycloak-4D4D4D?logo=keycloak&logoColor=white">
+  <img alt="WireGuard" src="https://img.shields.io/badge/WireGuard-88171A?logo=wireguard&logoColor=white">
+  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white">
 </p>
 
 ---
