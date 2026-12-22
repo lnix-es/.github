@@ -21,9 +21,9 @@
 
 <table>
 <tr>
-<td align="center" width="33%"><h3>3 semanas → 48 h</h3>Puesta en servicio de puestos de trabajo tras automatizar el despliegue (MECM · MDT · WDS)</td>
-<td align="center" width="33%"><h3>0 errores críticos</h3>Despliegues de infraestructura bajo ENS automatizados con Ansible, Terraform y Jenkins</td>
-<td align="center" width="33%"><h3>Minutos, no días</h3>Altas masivas en AD, Exchange y SharePoint con scripts validados y auditables</td>
+<td align="center" width="33%"><h3>De semanas a horas</h3>Puesta en servicio de puestos de trabajo automatizando el despliegue de sistemas</td>
+<td align="center" width="33%"><h3>Cero cambios a mano</h3>Infraestructura bajo ENS desplegada como código, repetible y auditable</td>
+<td align="center" width="33%"><h3>Minutos, no días</h3>Tareas administrativas masivas automatizadas con validación y registro</td>
 </tr>
 <tr>
 <td align="center"><h3>Administradores formados</h3>Programas de formación técnica en sistemas para equipos de administración</td>
@@ -34,9 +34,9 @@
 
 ## 🧭 De dónde venimos
 
-LNix nace de **años operando infraestructura crítica en entornos de Defensa**, donde una caída
-no es una molestia, es un problema operativo, y donde cada cambio tiene que pasar el
-**Esquema Nacional de Seguridad**.
+LNix nace de **años operando infraestructura crítica en el sector público y entornos regulados**,
+donde una caída no es una molestia, es un problema operativo, y donde cada cambio tiene que
+cumplir el **Esquema Nacional de Seguridad**.
 
 Allí también **formamos a administradores de sistemas** y dimos **charlas de IA aplicada**: enseñar
 nos obligó a entender cada tecnología a fondo, no solo a usarla.
@@ -47,9 +47,9 @@ Aprendimos tres cosas que hoy aplicamos a cada cliente:
 2. **La seguridad no se añade al final.** Se diseña desde el primer día.
 3. **La tecnología está para devolverle tiempo a las personas**, no para quitárselo.
 
-## 🛠️ Qué hacemos por ti
+## 🛠️ En qué somos fuertes
 
-| | Te ayudamos a… | Cómo |
+| | Objetivo | Cómo |
 |---|---|---|
 | 🏗️ **Modernizar** | Dejar atrás servidores montados a mano que nadie se atreve a tocar | Migración y consolidación, virtualización (VMware, Proxmox, Hyper-V), nube e infraestructura como código |
 | ⚙️ **Automatizar** | Que las tareas repetitivas se hagan solas, siempre igual y sin errores | Ansible, Terraform, pipelines CI/CD, PowerShell y Python |
@@ -70,7 +70,7 @@ Aprendimos tres cosas que hoy aplicamos a cada cliente:
 
 ## 🚀 En qué estamos trabajando
 
-Proyectos abiertos que muestran **cómo trabajamos**. Úsalos, estúdialos o pídenos que los adaptemos a tu caso.
+Proyectos abiertos que muestran **cómo trabajamos**. Úsalos, estúdialos y mejóralos: las *issues* y los *pull requests* son bienvenidos.
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -82,15 +82,15 @@ Proyectos abiertos que muestran **cómo trabajamos**. Úsalos, estúdialos o pí
 | 👥 [**ad-bulk-provisioning**](https://github.com/lnix-es/ad-bulk-provisioning) | Altas masivas en Active Directory con ensayo previo, nombres sin colisiones y registro auditable |
 
 > **Así encajan:** `terraform` crea la VM → `ansible` la bastiona → `audit` genera la evidencia.
-> Ese es el ciclo que montamos en tu infraestructura.
+> Infraestructura reproducible, segura y con evidencias, de principio a fin.
 
-## 🤝 Cómo trabajamos
+## 🤝 Nuestros principios
 
 ```text
-1. Diagnóstico   →  Auditamos tu situación actual y te damos un informe claro. Sin compromiso.
-2. Plan          →  Priorizamos por impacto: primero lo que más tiempo o riesgo te quita.
-3. Código        →  Todo queda como código versionado. Nada de "solo lo sabe tocar fulano".
-4. Traspaso      →  Documentación y formación para que tu equipo sea autónomo.
+1. Medir         →  Antes de cambiar nada, entender el estado real con datos.
+2. Priorizar     →  Primero lo que más tiempo o riesgo quita.
+3. Código        →  Todo como código versionado. Nada de "solo lo sabe tocar fulano".
+4. Compartir     →  Documentación y formación para que cualquiera pueda mantenerlo.
 ```
 
 ## 🧰 Stack
@@ -127,6 +127,5 @@ Proyectos abiertos que muestran **cómo trabajamos**. Úsalos, estúdialos o pí
 
 <h3 align="center">¿Tu infraestructura depende de una persona, de un Excel o de la suerte?</h3>
 <p align="center">
-  Cuéntanos tu caso en <a href="mailto:contacto@lnix.es"><b>contacto@lnix.es</b></a>.
-  El primer diagnóstico es gratuito.
+  Sigue <b>LNix</b> para ver nuevos proyectos y mejoras. ¿Ideas o dudas? <a href="mailto:contacto@lnix.es"><b>contacto@lnix.es</b></a>
 </p>
